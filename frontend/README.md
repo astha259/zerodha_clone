@@ -1,70 +1,102 @@
-# Getting Started with Create React App
+# Zerodha Clone – Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A responsive frontend application inspired by the Zerodha trading platform, built using React.js.
 
-## Available Scripts
+## About
 
-In the project directory, you can run:
+This project is the frontend part of my Zerodha Clone. It provides a user-friendly interface with responsive pages for exploring the platform, viewing products, pricing, company information, and accessing signup and login pages.
 
-### `npm start`
+## Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Responsive Navigation Bar
+- Home Page
+- About Page
+- Products Page
+- Pricing Page
+- Support Page
+- User Signup Page
+- User Login Page
+- Responsive Footer
+- React Router for Navigation
+- Mobile-Friendly UI
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Technologies Used
 
-### `npm test`
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
+- React Router DOM
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Folder Structure
 
-### `npm run build`
+```text
+frontend/
+│
+├── public/
+│   ├── media/
+│   │   └── images/
+│   └── index.html
+│
+├── src/
+│   ├── landing_page/
+│   │   ├── about/
+│   │   ├── home/
+│   │   ├── login/
+│   │   ├── pricing/
+│   │   ├── products/
+│   │   ├── signup/
+│   │   ├── support/
+│   │   ├── Navbar.js
+│   │   └── Footer.js
+│   │
+│   ├── App.js
+│   ├── index.js
+│   └── index.css
+│
+└── package.json
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Getting Started
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 1. Navigate to Frontend Folder
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+cd frontend
+```
 
-### `npm run eject`
+### 2. Install Dependencies
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 3. Start Development Server
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+The application will open at:
 
-## Learn More
+http://localhost:3000
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Learning Outcomes
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- Understanding React components
+- React Router implementation
+- Creating reusable UI components
+- Responsive web design
+- Working with CSS and Bootstrap
+- Organizing a React project
 
-### Code Splitting
+## Disclaimer
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+This project is developed for educational purposes only. It is not affiliated with or endorsed by Zerodha.
 
-### Analyzing the Bundle Size
+## Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+**Astha Bharti**
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+GitHub: https://github.com/astha259
