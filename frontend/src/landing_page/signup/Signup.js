@@ -25,6 +25,7 @@ function Signup() {
       });
 
       alert(response.data.message);
+      window.location.href = "/login";
     } catch (error) {
       alert(error.response?.data?.message || "Signup failed!");
     }

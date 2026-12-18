@@ -12,7 +12,7 @@ const TopBar = () => {
         { withCredentials: true },
       );
 
-      window.location.href = "http://localhost:3000/login";
+     window.location.href = "https://zerodha-clone-kohl.vercel.app/login";
     } catch (error) {
       alert("Logout failed!");
     }

@@ -22,7 +22,7 @@ function ProtectedRoute({ children }) {
   }
 
   if (isAuthenticated === false) {
-    window.location.href = "http://localhost:3000/login";
+    window.location.href = "https://zerodha-clone-kohl.vercel.app/login";
     return null;
   }
 
