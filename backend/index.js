@@ -28,9 +28,12 @@ app.set("trust proxy", 1);
 
 app.use(
   cors({
-    origin: ["http://localhost:3000", "http://localhost:3001"],
+    origin: [
+      "https://zerodha-clone-kohl.vercel.app",
+      "https://zerodha-clone-dashboard-beta.vercel.app",
+    ],
     credentials: true,
-  })
+  }),
 );
 
 app.use(bodyParser.json());
@@ -42,11 +45,11 @@ app.use(
     saveUninitialized: false,
     cookie: {
       httpOnly: true,
-      secure: false,
-      sameSite: "lax",
+      secure: true,
+      sameSite: "none",
       maxAge: 24 * 60 * 60 * 1000,
     },
-  })
+  }),
 );
 
 app.use(passport.initialize());
@@ -55,10 +58,10 @@ app.use(passport.session());
 app.post("/signup", (req, res) => {
   UserModel.register(
     new UserModel({
-  fullName: req.body.fullName,
-  mobile: req.body.mobile,
-  email: req.body.email,
-}),
+      fullName: req.body.fullName,
+      mobile: req.body.mobile,
+      email: req.body.email,
+    }),
     req.body.password,
     (err, user) => {
       if (err) {
@@ -68,7 +71,7 @@ app.post("/signup", (req, res) => {
       res.status(201).json({
         message: "User registered successfully!",
       });
-    }
+    },
   );
 });
 
