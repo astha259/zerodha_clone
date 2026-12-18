@@ -6,7 +6,7 @@ function ProtectedRoute({ children }) {
 
   useEffect(() => {
     axios
-      .get("http://localhost:3002/checkAuth", {
+      .get("https://zerodha-clone-q8cd.onrender.com/checkAuth", {
         withCredentials: true,
       })
       .then((response) => {

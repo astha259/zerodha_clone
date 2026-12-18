@@ -11,7 +11,7 @@ function Login() {
 
     try {
       const response = await axios.post(
-        "http://localhost:3002/login",
+        "https://zerodha-clone-q8cd.onrender.com/login",
         {
           email: email,
           password: password,
@@ -22,7 +22,7 @@ function Login() {
       );
 
       alert(response.data.message);
-      window.location.href = "http://localhost:3001";
+      window.location.href = "https://zerodha-clone-dashboard-beta.vercel.app/";
     } catch (error) {
       alert(error.response?.data?.message || "Login failed!");
     }
