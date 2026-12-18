@@ -24,6 +24,7 @@ const PORT = process.env.PORT || 3002;
 const uri = process.env.MONGODB_URI;
 
 const app = express();
+app.set("trust proxy", 1);
 
 app.use(
   cors({
