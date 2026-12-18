@@ -25,53 +25,53 @@ function Footer() {
           {/* Account */}
           <div className="col-6 col-sm-6 col-lg-4 col-xl-2 mb-4">
             <p className="fw-semibold">Account</p>
-            <a href="">Open demat account</a><br />
-            <a href="">Minor demat account</a><br />
-            <a href="">NRI demat account</a><br />
-            <a href="">HUF demat</a><br />
-            <a href="">account Commodity</a><br />
-            <a href="">Dematerialisation</a><br />
-            <a href="">Fund transfer</a><br />
-            <a href="">MTF</a>
+            <a href="/">Open demat account</a><br />
+            <a href="/">Minor demat account</a><br />
+            <a href="/">NRI demat account</a><br />
+            <a href="/">HUF demat</a><br />
+            <a href="/">account Commodity</a><br />
+            <a href="/">Dematerialisation</a><br />
+            <a href="/">Fund transfer</a><br />
+            <a href="/">MTF</a>
           </div>
 
           {/* Support */}
           <div className="col-6 col-sm-6 col-lg-4 col-xl-2 mb-4">
             <p className="fw-semibold">Support</p>
-            <a href="">Contact us</a><br />
-            <a href="">Support portal</a><br />
-            <a href="">How to file a complaint?</a><br />
-            <a href="">Status of your complaints</a><br />
-            <a href="">Bulletin</a><br />
-            <a href="">Circular</a><br />
-            <a href="">Z-Connect blog</a><br />
-            <a href="">Downloads</a>
+            <a href="/">Contact us</a><br />
+            <a href="/">Support portal</a><br />
+            <a href="/">How to file a complaint?</a><br />
+            <a href="/">Status of your complaints</a><br />
+            <a href="/">Bulletin</a><br />
+            <a href="/">Circular</a><br />
+            <a href="/">Z-Connect blog</a><br />
+            <a href="/">Downloads</a>
           </div>
 
           {/* Company */}
           <div className="col-6 col-sm-6 col-lg-4 col-xl-2 mb-4">
             <p className="fw-semibold">Company</p>
-            <a href="">About</a><br />
-            <a href="">Philosophy</a><br />
-            <a href="">Press & media</a><br />
-            <a href="">Careers</a><br />
-            <a href="">Zerodha Cares (CSR)</a><br />
-            <a href="">Zerodha.tech</a><br />
-            <a href="">Open source</a><br />
-            <a href="">Referral program</a>
+            <a href="/">About</a><br />
+            <a href="/">Philosophy</a><br />
+            <a href="/">Press & media</a><br />
+            <a href="/">Careers</a><br />
+            <a href="/">Zerodha Cares (CSR)</a><br />
+            <a href="/">Zerodha.tech</a><br />
+            <a href="/">Open source</a><br />
+            <a href="/">Referral program</a>
           </div>
 
           {/* Quick Links */}
           <div className="col-6 col-sm-6 col-lg-4 col-xl-2 mb-4">
             <p className="fw-semibold">Quick links</p>
             <a href="https://zerodha.com/ipo/">Upcoming IPOs</a><br />
-            <a href="">Brokerage charges</a><br />
-            <a href="">Market holidays</a><br />
-            <a href="">Economic calendar</a><br />
-            <a href="">Calculators</a><br />
-            <a href="">Markets</a><br />
-            <a href="">Sectors</a><br />
-            <a href="">Gift Nifty</a>
+            <a href="/">Brokerage charges</a><br />
+            <a href="/">Market holidays</a><br />
+            <a href="/">Economic calendar</a><br />
+            <a href="/">Calculators</a><br />
+            <a href="/">Markets</a><br />
+            <a href="/">Sectors</a><br />
+            <a href="/">Gift Nifty</a>
           </div>
 
         </div>

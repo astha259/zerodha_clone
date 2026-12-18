@@ -48,12 +48,12 @@ function Stats() {
           />
 
           <div className="d-flex flex-column flex-sm-row justify-content-center align-items-center gap-3 mt-3">
-            <a href="" style={{ textDecoration: "none" }}>
+            <a href="/" style={{ textDecoration: "none" }}>
               Explore our products{" "}
               <i className="fa-solid fa-arrow-right-long"></i>
             </a>
 
-            <a href="" style={{ textDecoration: "none" }}>
+            <a href="/" style={{ textDecoration: "none" }}>
               Try Kite demo{" "}
               <i className="fa-solid fa-arrow-right-long"></i>
             </a>

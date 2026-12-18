@@ -24,7 +24,7 @@ function Education() {
             covering everything from the basics to advanced trading.
           </p>
 
-          <a href="" style={{ textDecoration: "none" }}>
+          <a href="/" style={{ textDecoration: "none" }}>
             Varsity <i className="fa-solid fa-arrow-right-long"></i>
           </a>
 
@@ -33,7 +33,7 @@ function Education() {
             India for all your market related queries.
           </p>
 
-          <a href="" style={{ textDecoration: "none" }}>
+          <a href="/" style={{ textDecoration: "none" }}>
             TradingQ&A <i className="fa-solid fa-arrow-right-long"></i>
           </a>
         </div>

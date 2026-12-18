@@ -13,7 +13,7 @@ function Hero() {
 
         <p className="mt-3 mb-4 mb-md-5">
           Check out our{" "}
-          <a href="" style={{ textDecoration: "none" }}>
+          <a href="/" style={{ textDecoration: "none" }}>
             investment offerings{" "}
             <i className="fa-solid fa-arrow-right-long"></i>
           </a>
