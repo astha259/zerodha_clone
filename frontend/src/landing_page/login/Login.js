@@ -22,7 +22,7 @@ function Login() {
       );
 
       alert(response.data.message);
-      window.location.href = "/dashboard/";
+      window.location.href = "/dashboard";
     } catch (error) {
       alert(error.response?.data?.message || "Login failed!");
     }
