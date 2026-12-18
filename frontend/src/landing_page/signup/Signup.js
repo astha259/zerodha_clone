@@ -17,7 +17,7 @@ function Signup() {
     }
 
     try {
-      const response = await axios.post("https://zerodha-clone-q8cd.onrender.com/signup", {
+      const response = await axios.post("/api/signup", {
         fullName: fullName,
         mobile: mobile,
         email: email,

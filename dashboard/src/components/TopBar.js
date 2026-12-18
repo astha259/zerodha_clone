@@ -7,12 +7,12 @@ const TopBar = () => {
   const handleLogout = async () => {
     try {
       await axios.post(
-        "https://zerodha-clone-q8cd.onrender.com/logout",
+        "/api/logout",
         {},
         { withCredentials: true },
       );
 
-     window.location.href = "https://zerodha-clone-kohl.vercel.app/login";
+     window.location.href = "/login";;
     } catch (error) {
       alert("Logout failed!");
     }

@@ -1,0 +1,17 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://zerodha-clone-q8cd.onrender.com/:path*"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "https://zerodha-clone-dashboard-beta.vercel.app/"
+    },
+    {
+      "source": "/dashboard/:path*",
+      "destination": "https://zerodha-clone-dashboard-beta.vercel.app/:path*"
+    }
+  ]
+}

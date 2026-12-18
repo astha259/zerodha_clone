@@ -6,7 +6,7 @@ function ProtectedRoute({ children }) {
 
   useEffect(() => {
     axios
-      .get("https://zerodha-clone-q8cd.onrender.com/checkAuth", {
+      .get("/api/checkAuth", {
         withCredentials: true,
       })
       .then((response) => {
@@ -22,7 +22,7 @@ function ProtectedRoute({ children }) {
   }
 
   if (isAuthenticated === false) {
-    window.location.href = "https://zerodha-clone-kohl.vercel.app/login";
+    window.location.href = "/login";
     return null;
   }
 

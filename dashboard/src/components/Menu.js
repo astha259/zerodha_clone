@@ -10,7 +10,7 @@ const Menu = ({ onLogout }) => {
 
   useEffect(() => {
     axios
-      .get("https://zerodha-clone-q8cd.onrender.com/checkAuth", {
+      .get("/api/checkAuth", {
         withCredentials: true,
       })
       .then((response) => {
