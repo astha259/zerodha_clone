@@ -86,7 +86,7 @@ function CreateTicket({ search }) {
               <div className="category-questions">
                 {category.questions.map((question, i) => (
                   <p key={i}>
-                    <a href="#">{question}</a>
+                    <a href="/">{question}</a>
                   </p>
                 ))}
               </div>
@@ -105,14 +105,14 @@ function CreateTicket({ search }) {
           <div className="support-news mb-4">
             <ul>
               <li>
-                <a href="#">
+                <a href="/">
                   Trading holiday on account of Guru Nanak Jayanti on November
                   24, 2026
                 </a>
               </li>
 
               <li>
-                <a href="#">
+                <a href="/">
                   Latest Intraday leverages and Square-off timings
                 </a>
               </li>
@@ -122,11 +122,11 @@ function CreateTicket({ search }) {
           <div className="quick-links">
             <h6>Quick links</h6>
 
-            <a href="#">1. Track account opening</a>
-            <a href="#">2. Track segment activation</a>
-            <a href="#">3. Intraday margins</a>
-            <a href="#">4. Kite user manual</a>
-            <a href="#">5. Learn how to create a ticket</a>
+            <a href="/">1. Track account opening</a>
+            <a href="/">2. Track segment activation</a>
+            <a href="/">3. Intraday margins</a>
+            <a href="/">4. Kite user manual</a>
+            <a href="/">5. Learn how to create a ticket</a>
           </div>
         </div>
 

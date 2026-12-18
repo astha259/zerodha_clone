@@ -9,7 +9,7 @@ function Hero() {
         <div className="col-12">
           <img
             src="media/images/homeHero.png"
-            alt="Hero Image"
+            alt="Zerodha investment platform"
             className="img-fluid mb-4 mb-md-5"
           />
         </div>
