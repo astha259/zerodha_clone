@@ -38,7 +38,7 @@ function RightSection({
               {googlePlay && (
                 <a href={googlePlay}>
                   <img
-                    src="media/images/googlePlayBadge.svg"
+                    src="/media/images/googlePlayBadge.svg"
                     alt="Google Play"
                     style={{ maxWidth: "140px", width: "100%" }}
                   />
@@ -48,7 +48,7 @@ function RightSection({
               {appStore && (
                 <a href={appStore}>
                   <img
-                    src="media/images/appStoreBadge.svg"
+                    src="/media/images/appStoreBadge.svg"
                     alt="App Store"
                     style={{ maxWidth: "140px", width: "100%" }}
                   />

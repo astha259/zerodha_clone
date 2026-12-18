@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Link } from "react-router-dom";
 
@@ -8,7 +7,7 @@ function Hero() {
       <div className="row text-center justify-content-center">
         <div className="col-12">
           <img
-            src="media/images/homeHero.png"
+            src="/media/images/homeHero.png"
             alt="Zerodha investment platform"
             className="img-fluid mb-4 mb-md-5"
           />

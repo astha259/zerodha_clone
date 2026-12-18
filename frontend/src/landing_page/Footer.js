@@ -12,7 +12,7 @@ function Footer() {
           <div className="col-12 col-sm-6 col-lg-4 col-xl-2 mb-4">
             <div className="text-center text-sm-start">
               <img
-                src="media/images/logo.svg"
+                src="/media/images/logo.svg"
                 alt="Zerodha"
                 style={{ width: "130px", maxWidth: "100%" }}
               />

@@ -12,7 +12,7 @@ function Navbar() {
         {/* Logo */}
         <Link className="navbar-brand" to="/">
           <img
-            src="media/images/logo.svg"
+            src="/media/images/logo.svg"
             style={{ width: "130px", maxWidth: "100%" }}
             alt="Logo"
           />

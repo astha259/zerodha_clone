@@ -18,7 +18,7 @@ function Universe() {
 
         <div className="col-12 col-sm-6 col-md-4 p-3 mt-4 mt-md-5">
           <img
-            src="media/images/zerodhafundhouse.png"
+            src="/media/images/zerodhafundhouse.png"
             alt="Zerodha Fund House"
             className="img-fluid"
             style={{ width: "60%" }}
@@ -31,7 +31,7 @@ function Universe() {
 
         <div className="col-12 col-sm-6 col-md-4 p-3 mt-4 mt-md-5">
           <img
-            src="media/images/sensibullLogo.svg"
+            src="/media/images/sensibullLogo.svg"
             alt="Sensibull"
             className="img-fluid"
             style={{ width: "50%" }}
@@ -45,7 +45,7 @@ function Universe() {
 
         <div className="col-12 col-sm-6 col-md-4 p-3 mt-4 mt-md-5">
           <img
-            src="media/images/tijori.svg"
+            src="/media/images/tijori.svg"
             alt="Tijori"
             className="img-fluid"
             style={{ width: "50%" }}
@@ -58,7 +58,7 @@ function Universe() {
 
         <div className="col-12 col-sm-6 col-md-4 p-3 mt-4 mt-md-5">
           <img
-            src="media/images/streakLogo.png"
+            src="/media/images/streakLogo.png"
             alt="Streak"
             className="img-fluid"
             style={{ width: "50%" }}
@@ -71,7 +71,7 @@ function Universe() {
 
         <div className="col-12 col-sm-6 col-md-4 p-3 mt-4 mt-md-5">
           <img
-            src="media/images/smallcaseLogo.png"
+            src="/media/images/smallcaseLogo.png"
             alt="Smallcase"
             className="img-fluid"
             style={{ width: "50%" }}
@@ -84,7 +84,7 @@ function Universe() {
 
         <div className="col-12 col-sm-6 col-md-4 p-3 mt-4 mt-md-5">
           <img
-            src="media/images/dittoLogo.png"
+            src="/media/images/dittoLogo.png"
             alt="Ditto"
             className="img-fluid"
             style={{ width: "30%" }}

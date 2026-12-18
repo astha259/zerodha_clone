@@ -7,7 +7,7 @@ function NotFound() {
       <div className="row justify-content-center text-center">
         <div className="col-12 col-md-10 col-lg-8">
           <img
-            src="media/images/homeHero.png"
+            src="/media/images/homeHero.png"
             alt="Page Not Found"
             className="img-fluid mb-4"
             style={{ maxHeight: "350px", objectFit: "contain" }}

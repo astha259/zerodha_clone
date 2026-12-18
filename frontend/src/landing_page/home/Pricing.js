@@ -23,7 +23,7 @@ function Pricing() {
           <div className="row text-center">
             <div className="col-12 col-sm-4 mb-4 mb-sm-0">
               <img
-                src="media/images/pricing-eq.svg"
+                src="/media/images/pricing-eq.svg"
                 alt="Free Account Opening"
                 className="img-fluid mb-2"
               />
@@ -32,7 +32,7 @@ function Pricing() {
 
             <div className="col-12 col-sm-4 mb-4 mb-sm-0">
               <img
-                src="media/images/pricing-eq.svg"
+                src="/media/images/pricing-eq.svg"
                 alt="Free Equity Delivery"
                 className="img-fluid mb-2"
               />
@@ -41,7 +41,7 @@ function Pricing() {
 
             <div className="col-12 col-sm-4">
               <img
-                src="media/images/other-trades.svg"
+                src="/media/images/other-trades.svg"
                 alt="Intraday and F&O"
                 className="img-fluid mb-2"
               />

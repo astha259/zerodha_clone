@@ -14,7 +14,7 @@ function Team() {
       >
         <div className="col-12 col-md-6 p-3 text-center">
           <img
-            src="media/images/nithinKamath.jpg"
+            src="/media/images/nithinKamath.jpg"
             alt="Nithin Kamath"
             style={{
               borderRadius: "100%",

@@ -7,7 +7,7 @@ function Awards() {
       <div className="row align-items-center">
         <div className="col-12 col-md-6 p-3 p-md-5 text-center">
           <img
-            src="media/images/largestBroker.svg"
+            src="/media/images/largestBroker.svg"
             alt="Largest stock broker"
             className="img-fluid"
           />
@@ -43,7 +43,7 @@ function Awards() {
           </div>
 
           <img
-            src="media/images/pressLogos.png"
+            src="/media/images/pressLogos.png"
             alt="Press logos"
             className="img-fluid"
             style={{ width: "90%" }}

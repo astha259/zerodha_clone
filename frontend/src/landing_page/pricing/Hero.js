@@ -17,7 +17,7 @@ function Hero() {
 
         <div className="col-12 col-sm-6 col-md-4 p-3 p-md-4">
           <img
-            src="media/images/pricingEquity.svg"
+            src="/media/images/pricingEquity.svg"
             alt="Free equity delivery"
             className="img-fluid mb-3"
             style={{ maxWidth: "180px" }}
@@ -31,7 +31,7 @@ function Hero() {
 
         <div className="col-12 col-sm-6 col-md-4 p-3 p-md-4">
           <img
-            src="media/images/intradayTrades.svg"
+            src="/media/images/intradayTrades.svg"
             alt="Intraday and F&O trades"
             className="img-fluid mb-3"
             style={{ maxWidth: "180px" }}
@@ -46,7 +46,7 @@ function Hero() {
 
         <div className="col-12 col-sm-6 col-md-4 p-3 p-md-4">
           <img
-            src="media/images/pricingEquity.svg"
+            src="/media/images/pricingEquity.svg"
             alt="Free direct mutual funds"
             className="img-fluid mb-3"
             style={{ maxWidth: "180px" }}
